@@ -1,2 +1,3 @@
-# alu-higher_level_programming
-Introduction to Python Programming and Databases
+# ALU Higher Level Programming
+
+This repository contains Python and Shell scripting projects from ALU.
